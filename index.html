@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https:; img-src data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-src 'none'"
+    />
+    <title>Folha · Editor Markdown</title>
+    <script type="module" crossorigin src="./assets/index-Bi6P8AJU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BjfJU2wJ.css">
+  </head>
+  <body>
+    <header>
+      <strong><i data-lucide="layers"></i>Folha</strong><span id="name"></span
+      ><button id="reset" title="Novo documento">
+        <i data-lucide="file-plus"></i></button
+      ><button id="open"><i data-lucide="folder-open"></i>Abrir</button
+      ><button id="folder" title="Abrir pasta com arquivos e imagens">
+        Pasta</button
+      ><button id="save"><i data-lucide="download"></i>Salvar</button>
+    </header>
+    <input hidden id="directory" type="file" webkitdirectory multiple />
+    <div hidden id="library">
+      <button id="back">← Voltar</button
+      ><select id="documents" aria-label="Documentos da pasta"></select>
+    </div>
+    <main>
+      <section>
+        <nav>
+          <div>
+            <button id="code"><i data-lucide="code"></i>Código</button
+            ><button id="visual"><i data-lucide="pen-line"></i>Visual</button>
+          </div>
+          <button id="diagram" title="Inserir diagrama Mermaid">
+            <i data-lucide="workflow"></i>Mermaid
+          </button>
+        </nav>
+        <div id="tools" hidden></div>
+        <textarea
+          id="source"
+          spellcheck="false"
+          aria-label="Código Markdown"
+        ></textarea>
+        <article hidden id="rich"></article>
+      </section>
+      <section id="preview">
+        <nav>
+          <b><i data-lucide="eye"></i>Prévia</b
+          ><button id="expand" title="Alternar tela de leitura">
+            <i data-lucide="maximize"></i>
+          </button>
+        </nav>
+        <article id="output"></article>
+      </section>
+    </main>
+    <footer>
+      <span id="status"></span><span id="count"></span
+      ><button id="mobile">Prévia</button
+      ><small><i data-lucide="lock"></i> Edição local</small>
+    </footer>
+    <input type="file" id="file" accept=".md,.markdown,.txt,.mdx" hidden />
+  </body>
+</html>
