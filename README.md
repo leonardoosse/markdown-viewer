@@ -3,8 +3,8 @@
 [Abra o editor](https://leonardoosse.github.io/markdown-viewer/) para editar Markdown no navegador.
 
 - **Abrir** lê um arquivo local em UTF-8. O botão de nova página cria um documento vazio.
-- **Código** preserva a sintaxe digitada. As quebras de linha são normalizadas para LF.
-- **Visual** usa Tiptap. Ao editar, o conteúdo é convertido novamente para Markdown. Sintaxes personalizadas, HTML e metadados podem mudar ou se perder. Prefira Código nesses casos.
+- **Código** sincroniza a rolagem entre o texto e a prévia nos dois sentidos. Usa os títulos como referências e preserva a sintaxe digitada. As quebras de linha são normalizadas para LF.
+- **Visual** reúne prévia e edição em uma página. Use **Editar diagrama** para ajustar o Mermaid e **Ocultar código** para recolher o bloco. O editor usa Tiptap. Ao editar, o conteúdo é convertido novamente para Markdown. Sintaxes personalizadas, HTML e metadados podem mudar ou se perder. Prefira Código nesses casos.
 - **Mermaid** insere um fluxograma de exemplo. Edite o bloco de código para atualizar a prévia. Em telas pequenas, toque em Prévia no rodapé.
 - **Salvar** (Ctrl ou Cmd + S) solicita o download de uma cópia. Confira o download antes de sair. Não há armazenamento automático.
 

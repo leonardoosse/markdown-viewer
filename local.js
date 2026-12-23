@@ -129,7 +129,7 @@ export function setupFolder({ canReplace, load, snapshot }) {
     const path = resolve(href);
     if (path === current && href.startsWith("#")) {
       const slug = decodeURIComponent(href.slice(1)).toLowerCase();
-      Array.from($("output").querySelectorAll("h1,h2,h3,h4,h5,h6"))
+      Array.from(e.currentTarget.querySelectorAll("h1,h2,h3,h4,h5,h6"))
         .find((h) => h.textContent.toLowerCase().replace(/\s+/g, "-") === slug)
         ?.scrollIntoView();
     } else if (path !== current) visit(path);

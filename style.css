@@ -286,3 +286,42 @@ article a {
     padding-left: 8px;
   }
 }
+main.visual {
+  grid-template-columns: 1fr;
+}
+.visual #preview,
+body:has(main.visual) #mobile {
+  display: none;
+}
+.visual #rich,
+.visual #tools {
+  padding-inline: max(5%, (100% - 850px)/2);
+}
+.visual #tools {
+  border-bottom: 1px solid #e7e9ef;
+}
+.diagram {
+  margin: 1em 0;
+}
+.diagram img {
+  display: block;
+  margin: auto;
+  max-height: 60vh;
+  width: 100%;
+  object-fit: contain;
+}
+.diagram button {
+  margin: 6px auto;
+  color: #5944d8;
+}
+#rich img:not(.ProseMirror-separator) {
+  max-height: 65vh;
+  object-fit: contain;
+}
+#rich span button {
+  display: inline-flex;
+}
+#source,
+#output {
+  overflow-anchor: none;
+}
