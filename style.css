@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f5f8;
+  color: #22293c;
+  font: 14px system-ui;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+header,
+nav,
+footer,
+button,
+header strong,
+nav b,
+small,
+nav div,
+#tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+header {
+  background: white;
+  padding: 14px 2%;
+  border-bottom: 1px solid #dddfea;
+}
+header strong {
+  font-size: 21px;
+  letter-spacing: -1px;
+  margin-right: 18px;
+}
+svg.lucide {
+  width: 17px;
+  height: 17px;
+}
+strong svg.lucide {
+  background: #5944d8;
+  color: white;
+  border-radius: 10px;
+  padding: 7px;
+  width: 35px;
+  height: 35px;
+}
+#name {
+  margin-right: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #596078;
+}
+button {
+  font: 600 13px system-ui;
+  color: #515972;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 7px;
+  padding: 9px 12px;
+}
+button:hover,
+#tools .on {
+  background: #ebe9ff;
+  color: #4935bb;
+}
+#save {
+  background: #5944d8;
+  color: white;
+}
+#save:hover {
+  background: #4434ac;
+}
+#open {
+  border: 1px solid #dce0eb;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  min-height: 0;
+  flex: 1;
+  margin: 18px 2% 0;
+}
+section {
+  background: white;
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid #dddfea;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+nav {
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 60px;
+  flex: none;
+  border-bottom: 1px solid #e7e9ef;
+}
+nav div {
+  background: #f2f3f7;
+  padding: 4px;
+  border-radius: 10px;
+  gap: 0;
+}
+nav div button {
+  padding: 7px 10px;
+}
+.active {
+  background: white;
+  color: #5944d8;
+  box-shadow: 0 1px 4px #22335520;
+}
+nav b {
+  margin-left: 8px;
+}
+nav b svg,
+#diagram {
+  color: #5944d8;
+}
+textarea,
+article {
+  flex: 1;
+  overflow: auto;
+  padding: 24px 5%;
+  border: none;
+  outline: none;
+  resize: none;
+  color: inherit;
+}
+textarea,
+pre,
+code {
+  font:
+    14px/1.8 ui-monospace,
+    Menlo,
+    monospace;
+  tab-size: 2;
+}
+article {
+  font: 16px/1.65 system-ui;
+  overflow-wrap: anywhere;
+}
+article h1,
+article h2 {
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+article > :first-child,
+.tiptap > :first-child {
+  margin-top: 0;
+}
+.tiptap {
+  outline: none;
+  min-height: 100%;
+}
+pre,
+code {
+  background: #f5f5fb;
+  border-radius: 7px;
+  padding: 3px 5px;
+}
+pre {
+  padding: 16px;
+  overflow: auto;
+}
+pre code {
+  padding: 0;
+}
+blockquote {
+  margin: 1em 0;
+  border-left: 3px solid #8171ec;
+  padding-left: 15px;
+  color: #586078;
+}
+table {
+  border-collapse: collapse;
+}
+td,
+th {
+  border: 1px solid #ddd;
+  padding: 6px;
+}
+#output svg {
+  display: block;
+  margin: auto;
+}
+footer {
+  padding: 12px 2%;
+  font-size: 12px;
+  color: #606881;
+  gap: 18px;
+}
+small {
+  margin-left: auto;
+  font-size: 12px;
+}
+#tools {
+  padding: 6px;
+  flex-wrap: wrap;
+  gap: 0;
+}
+#tools button {
+  padding: 8px;
+}
+#mobile,
+[hidden],
+.wide section:first-child {
+  display: none;
+}
+.wide {
+  grid-template-columns: 1fr;
+}
+.wide article {
+  padding-inline: max(5%, (100% - 850px)/2);
+}
+@media (max-width: 780px) {
+  main {
+    grid-template-columns: 1fr;
+    margin-top: 8px;
+  }
+  main:not(.wide) #preview,
+  small,
+  header strong,
+  #count {
+    display: none;
+  }
+  #mobile {
+    display: flex;
+    margin-left: auto;
+  }
+  button {
+    padding: 8px;
+  }
+  footer {
+    padding-block: 4px;
+  }
+  nav {
+    padding: 0 8px;
+  }
+}
+#output img {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+#rich img {
+  max-width: 100%;
+}
+#library:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 2% 0;
+}
+#documents {
+  max-width: 65%;
+  padding: 6px;
+  border: 1px solid #dddfea;
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+}
+#back:disabled {
+  opacity: 0.45;
+}
+article a {
+  cursor: pointer;
+  color: #5944d8;
+}
+#output img:not([alt="Diagrama Mermaid"]) {
+  width: auto;
+  max-width: 100%;
+}
+@media (max-width: 520px) {
+  header {
+    flex-wrap: wrap;
+  }
+  #name {
+    width: 100%;
+    padding-left: 8px;
+  }
+}
